@@ -1,5 +1,5 @@
 # State Pay Rules Data Recheck & Diff Report
-Audit Timestamp: 2026-11-26T22:19:29.813Z
+Audit Timestamp: 2026-11-30T14:11:28.342Z
 
 Total Jurisdictions: 51
 Verified Jurisdictions: 51
